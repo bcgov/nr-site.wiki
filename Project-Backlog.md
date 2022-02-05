@@ -3,12 +3,12 @@
 The work being summarized here is about re-creating the functionality that is currently being delivered by [bconline](https://www.bconline.gov.bc.ca/).  The url below links to a document that describes what the existing application does:
 [https://www.bconline.gov.bc.ca/].  The next sections attempt to break the problem up into the features that the current application delivers.
 
-Existing app docs [https://www.bconline.gov.bc.ca/pdf/site_reg.pdf]
+Existing app docs (https://www.bconline.gov.bc.ca/pdf/site_reg.pdf)
 
 ## Login
 
 * user can login to the application, and authenticates using the BC Online keycloak.
-* user has the option of creating a new user that will pay for products by credit card using paybc.
+* user has the option of creating a new user that will pay for products by credit card using bconline api that links to paybc.
 * is an existing BC Online user and has the option of linking previous BC online account with the new account they are creating.
 * messaging informing the user that existing funds will eventually be transferred
 
