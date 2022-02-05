@@ -3,6 +3,8 @@
 The work being summarized here is about re-creating the functionality that is currently being delivered by [bconline](https://www.bconline.gov.bc.ca/).  The url below links to a document that describes what the existing application does:
 [https://www.bconline.gov.bc.ca/].  The next sections attempt to break the problem up into the features that the current application delivers.
 
+Existing app docs [https://www.bconline.gov.bc.ca/pdf/site_reg.pdf]
+
 ## Login
 
 * user can login to the application, and authenticates using the BC Online keycloak.
